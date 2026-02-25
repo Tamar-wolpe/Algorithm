@@ -1,0 +1,14 @@
+C:\שיעורי בית\Screening_test\Screening_test\bin\Debug\net8.0\Screening_test.exe
+C:\שיעורי בית\Screening_test\Screening_test\bin\Debug\net8.0\Screening_test.deps.json
+C:\שיעורי בית\Screening_test\Screening_test\bin\Debug\net8.0\Screening_test.runtimeconfig.json
+C:\שיעורי בית\Screening_test\Screening_test\bin\Debug\net8.0\Screening_test.dll
+C:\שיעורי בית\Screening_test\Screening_test\bin\Debug\net8.0\Screening_test.pdb
+C:\שיעורי בית\Screening_test\Screening_test\obj\Debug\net8.0\Screening_test.GeneratedMSBuildEditorConfig.editorconfig
+C:\שיעורי בית\Screening_test\Screening_test\obj\Debug\net8.0\Screening_test.AssemblyInfoInputs.cache
+C:\שיעורי בית\Screening_test\Screening_test\obj\Debug\net8.0\Screening_test.AssemblyInfo.cs
+C:\שיעורי בית\Screening_test\Screening_test\obj\Debug\net8.0\Screening_test.csproj.CoreCompileInputs.cache
+C:\שיעורי בית\Screening_test\Screening_test\obj\Debug\net8.0\Screening_test.dll
+C:\שיעורי בית\Screening_test\Screening_test\obj\Debug\net8.0\refint\Screening_test.dll
+C:\שיעורי בית\Screening_test\Screening_test\obj\Debug\net8.0\Screening_test.pdb
+C:\שיעורי בית\Screening_test\Screening_test\obj\Debug\net8.0\Screening_test.genruntimeconfig.cache
+C:\שיעורי בית\Screening_test\Screening_test\obj\Debug\net8.0\ref\Screening_test.dll

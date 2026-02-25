@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\Screening_test\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{15EB810E-C407-43C6-90FD-64AB50318E01}|Screening_test\\Screening_test.csproj|c:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\screening_test\\screening_test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15EB810E-C407-43C6-90FD-64AB50318E01}|Screening_test\\Screening_test.csproj|solutionrelative:screening_test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15EB810E-C407-43C6-90FD-64AB50318E01}|Screening_test\\Screening_test.csproj|c:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\screening_test\\screening_test\\smartarray.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15EB810E-C407-43C6-90FD-64AB50318E01}|Screening_test\\Screening_test.csproj|solutionrelative:screening_test\\smartarray.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SmartArray.cs",
+              "DocumentMoniker": "C:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\Screening_test\\Screening_test\\SmartArray.cs",
+              "RelativeDocumentMoniker": "Screening_test\\SmartArray.cs",
+              "ToolTip": "C:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\Screening_test\\Screening_test\\SmartArray.cs",
+              "RelativeToolTip": "Screening_test\\SmartArray.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T13:48:37.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\Screening_test\\Screening_test\\Program.cs",
+              "RelativeDocumentMoniker": "Screening_test\\Program.cs",
+              "ToolTip": "C:\\\u05E9\u05D9\u05E2\u05D5\u05E8\u05D9 \u05D1\u05D9\u05EA\\Screening_test\\Screening_test\\Program.cs",
+              "RelativeToolTip": "Screening_test\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T13:44:14.759Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
